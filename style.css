@@ -1,16 +1,16 @@
 /*
-Theme Name: Twenty Fifteen
-Theme URI: https://wordpress.org/themes/twentyfifteen/
-Author: the WordPress team
-Author URI: https://wordpress.org/
-Description: Our 2015 default theme is clean, blog-focused, and designed for clarity. Twenty Fifteen's simple, straightforward typography is readable on a wide variety of screen sizes, and suitable for multiple languages. We designed it using a mobile-first approach, meaning your content takes center-stage, regardless of whether your visitors arrive by smartphone, tablet, laptop, or desktop computer.
-Version: 2.0
-License: GNU General Public License v2 or later
-License URI: http://www.gnu.org/licenses/gpl-2.0.html
-Tags: blog, two-columns, left-sidebar, accessibility-ready, custom-background, custom-colors, custom-header, custom-logo, custom-menu, editor-style, featured-images, microformats, post-formats, rtl-language-support, sticky-post, threaded-comments, translation-ready
-Text Domain: twentyfifteen
+Theme Name: 凪
+Theme URI: https://github.com/lifishake/nagi
+Author: lifishake
+Author URI: https://github.com/lifishake/nagi
+Description: 自用主题。
+Version: 0.8.0
+License: Apache License, Version 2.0
+License URI: http://www.apache.org/licenses/LICENSE-2.0
+Tags: blog
+Text Domain: nagi
 
-This theme, like WordPress, is licensed under the GPL.
+This theme, like WordPress, is licensed under the Apache License, Version 2.0.
 Use it to make something cool, have fun, and share what you've learned with others.
 */
 
@@ -59,6 +59,10 @@ Use it to make something cool, have fun, and share what you've learned with othe
  * work of Eric Meyer, Nicolas Gallagher, Jonathan Neal, and Blueprint.
  */
 
+:root {
+	--color-background:hsl(60, 20%, 97.1%);
+}
+
 html, body, div, span, applet, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, abbr, acronym, address, big, cite, code, del, dfn, em, font, ins, kbd, q, s, samp, small, strike, strong, sub, sup, tt, var, dl, dt, dd, ol, ul, li, fieldset, form, label, legend, table, caption, tbody, tfoot, thead, tr, th, td {
 	border: 0;
 	font-family: inherit;
@@ -90,7 +94,7 @@ html {
 }
 
 body {
-	background: #f1f1f1;
+	background: var(--color-background, #f9f9f6);
 }
 
 article,
@@ -1794,74 +1798,6 @@ a.post-thumbnail:focus {
 	font-size: 16px;
 	position: relative;
 	top: 5px;
-}
-
-.author-info {
-	border-top: 1px solid #eaeaea;
-	border-top: 1px solid rgba(51, 51, 51, 0.1);
-	margin: 0 7.6923%;
-	padding: 7.6923% 0;
-}
-
-.author-info .avatar {
-	float: left;
-	height: 36px;
-	margin: 0 1.6em 1.6em 0;
-	width: 36px;
-}
-
-.author-heading {
-	color: #707070;
-	color: rgba(51, 51, 51, 0.7);
-	font-family: "Noto Sans", sans-serif;
-	font-size: 12px;
-	font-size: 1.2rem;
-	letter-spacing: 0.04em;
-	margin-bottom: 1.5em;
-	text-transform: uppercase;
-}
-
-.author-title {
-	clear: none;
-}
-
-.author-bio {
-	font-size: 12px;
-	font-size: 1.2rem;
-	line-height: 1.5;
-	overflow: hidden;
-	padding-bottom: 1px;
-}
-
-.author-description {
-	-webkit-hyphens: auto;
-	-moz-hyphens: auto;
-	-ms-hyphens: auto;
-	hyphens: auto;
-	word-wrap: break-word;
-}
-
-.author-description a {
-	border-bottom: 1px solid #333;
-}
-
-.author-description a:hover,
-.author-description a:focus {
-	border-bottom: 0;
-}
-
-.author-description > :last-child {
-	margin-bottom: 0;
-}
-
-.author-link {
-	white-space: nowrap;
-}
-
-.author-link:after {
-	content: "\f429";
-	position: relative;
-	top: 1px;
 }
 
 .entry-footer {

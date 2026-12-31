@@ -6,8 +6,10 @@
  * and the comment form.
  *
  * @package WordPress
- * @subpackage Twenty_Fifteen
- * @since Twenty Fifteen 1.0
+ * @subpackage Nagi
+ * @since Nage 1.0.0
+ * @date 2026-12-31
+ * @version 1.0.0
  */
 
 /*
@@ -25,28 +27,15 @@ if ( post_password_required() ) {
 	<?php if ( have_comments() ) : ?>
 		<h2 class="comments-title">
 			<?php
-				$comments_number = get_comments_number();
-				if ( '1' === $comments_number ) {
-					/* translators: %s: post title */
-					printf( _x( 'One thought on &ldquo;%s&rdquo;', 'comments title', 'twentyfifteen' ), get_the_title() );
-				} else {
-					printf(
-						/* translators: 1: number of comments, 2: post title */
-						_nx(
-							'%1$s thought on &ldquo;%2$s&rdquo;',
-							'%1$s thoughts on &ldquo;%2$s&rdquo;',
-							$comments_number,
-							'comments title',
-							'twentyfifteen'
-						),
-						number_format_i18n( $comments_number ),
-						get_the_title()
-					);
-				}
-			?>
+			$comment_arg=[
+				'post_id'=>get_the_ID(),
+				'count'=>'true',
+				'user_id'=>0,
+				'type'=>'comment'];
+			printf('已有%1$s条评论', get_comments($comment_arg) ); ?>
 		</h2>
 
-		<?php twentyfifteen_comment_nav(); ?>
+		<?php nagi_comment_nav(); ?>
 
 		<ol class="comment-list">
 			<?php
@@ -58,7 +47,7 @@ if ( post_password_required() ) {
 			?>
 		</ol><!-- .comment-list -->
 
-		<?php twentyfifteen_comment_nav(); ?>
+		<?php nagi_comment_nav(); ?>
 
 	<?php endif; // have_comments() ?>
 
@@ -66,7 +55,7 @@ if ( post_password_required() ) {
 		// If comments are closed and there are comments, let's leave a little note, shall we?
 		if ( ! comments_open() && get_comments_number() && post_type_supports( get_post_type(), 'comments' ) ) :
 	?>
-		<p class="no-comments"><?php _e( 'Comments are closed.', 'twentyfifteen' ); ?></p>
+		<p class="no-comments"><?php echo('评论关闭'); ?></p>
 	<?php endif; ?>
 
 	<?php comment_form(); ?>

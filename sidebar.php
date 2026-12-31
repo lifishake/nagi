@@ -1,10 +1,12 @@
 <?php
 /**
- * The sidebar containing the main widget area
+ * 侧边栏
  *
  * @package WordPress
- * @subpackage Twenty_Fifteen
- * @since Twenty Fifteen 1.0
+ * @subpackage Nagi
+ * @since Nagi 1.0.0
+ * @date 2026-12-31
+ * @version 1.0.0
  */
 
 if ( has_nav_menu( 'primary' ) || has_nav_menu( 'social' ) || is_active_sidebar( 'sidebar-1' )  ) : ?>

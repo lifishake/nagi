@@ -1,10 +1,12 @@
 <?php
 /**
- * The template for displaying 404 pages (not found)
+ * 用于显示404页面
  *
  * @package WordPress
- * @subpackage Twenty_Fifteen
- * @since Twenty Fifteen 1.0
+ * @subpackage Nagi
+ * @since Nagi 1.0.0
+ * @version 1.0.0
+ * @date 2026-12-31
  */
 
 get_header(); ?>
@@ -14,11 +16,11 @@ get_header(); ?>
 
 			<section class="error-404 not-found">
 				<header class="page-header">
-					<h1 class="page-title"><?php _e( 'Oops! That page can&rsquo;t be found.', 'twentyfifteen' ); ?></h1>
+					<h1 class="page-title"><?php echo( '无内容' ); ?></h1>
 				</header><!-- .page-header -->
 
 				<div class="page-content">
-					<p><?php _e( 'It looks like nothing was found at this location. Maybe try a search?', 'twentyfifteen' ); ?></p>
+					<p><?php echo( '什么都没有。试试搜索吧。' ); ?></p>
 
 					<?php get_search_form(); ?>
 				</div><!-- .page-content -->

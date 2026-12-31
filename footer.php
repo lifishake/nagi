@@ -5,8 +5,10 @@
  * Contains the closing of the "site-content" div and all content after.
  *
  * @package WordPress
- * @subpackage Twenty_Fifteen
- * @since Twenty Fifteen 1.0
+ * @subpackage Nagi
+ * @since Nagi 1.0.0
+ * @date 2026-12-31
+ * @version 1.0.0
  */
 ?>
 
@@ -27,8 +29,8 @@
 				the_privacy_policy_link( '', '<span role="separator" aria-hidden="true"></span>' );
 			}
 			?>
-			<a href="<?php echo esc_url( __( 'https://wordpress.org/', 'twentyfifteen' ) ); ?>" class="imprint">
-				<?php printf( __( 'Proudly powered by %s', 'twentyfifteen' ), 'WordPress' ); ?>
+			<a href="<?php echo esc_url( 'https://github.com/lifishake/nagi' ); ?>" class="imprint">
+				<?php echo( '&copy; 2005-'.date('Y') ); ?>
 			</a>
 		</div><!-- .site-info -->
 	</footer><!-- .site-footer -->
